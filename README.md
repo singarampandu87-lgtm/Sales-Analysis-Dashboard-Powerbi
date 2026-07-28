@@ -22,7 +22,7 @@ This project is an interactive Sales Analysis Dashboard built using Microsoft Po
 
 ## Dashboard Preview
 
-![Dashboard](Images/Dashboard.png)
+<img width="1332" height="747" alt="Dashboard png" src="https://github.com/user-attachments/assets/bd9ff704-803f-4962-9e4e-262991024e08" />
 
 ## Key Insights
 
